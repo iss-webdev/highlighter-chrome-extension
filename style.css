@@ -1,0 +1,10 @@
+body {
+    width: 250px;
+    font-family: arial;
+    padding: 10px;
+}
+
+li {
+    margin: 6px 0 ;
+    font-size: 14px;
+}
